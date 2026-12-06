@@ -37,14 +37,84 @@ With a strong engineering background, I enjoy building **modular applications** 
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:DC1695,100:22D3EE" width="100%" alt=""/>
 
-## 📊 Core Expertise
+## 📊 Technical Skills
+
+<sub>46 skills across 6 categories, taken from my portfolio at <a href="https://mdjony.dev.bd/skills">mdjony.dev.bd/skills</a></sub>
+
+### 🖥️ Backend & Logic
 
 ```text
-PHP              ████████████████████░  95%
-API Development  ██████████████████░░░  90%
-Laravel          █████████████████░░░░  85%
-Python           ████████████████░░░░░  80%
-Node.js          ██████████████░░░░░░░  70%
+Laravel                   █████████████████░░░  85%
+Node.js                   ██████████████░░░░░░  70%
+PHP                       ███████████████████░  95%
+Python                    ████████████████░░░░  80%
+API Development           ██████████████████░░  90%
+MySQL                     ██████████████████░░  90%
+MongoDB                   ████████████████░░░░  80%
+SQLite                    █████████████████░░░  85%
+Firebase                  ████████████████░░░░  80%
+JSON                      ██████████████████░░  90%
+```
+
+### 🎨 Frontend & UI
+
+```text
+HTML5 / CSS3              ███████████████████░  95%
+JavaScript                ████████████████░░░░  80%
+UI/UX Design              █████████████████░░░  85%
+WordPress                 ████████████████░░░░  80%
+Blogger                   ███████████████░░░░░  75%
+```
+
+### 🤖 AI Automation
+
+```text
+n8n                       ████████████████░░░░  80%
+Claude AI                 ████████████████░░░░  80%
+AI Automation             █████████████████░░░  85%
+Bot Development           ████████████████░░░░  80%
+```
+
+### 📱 Software Development
+
+```text
+Android Studio (Learning) ██████████░░░░░░░░░░  50%
+Sketchware                ████████████░░░░░░░░  60%
+Kodular                   ██████████░░░░░░░░░░  50%
+Google AI Studio          █████████████████░░░  85%
+MT Manager                ███████████████████░  95%
+APK Editor                █████████████████░░░  86%
+MP Hub & Others           ████████████░░░░░░░░  60%
+```
+
+### 🌐 Digital Tools
+
+```text
+Cyber Security            ██████████████████░░  88%
+Digital Marketing         ██████████████████░░  90%
+SEO Expert                █████████████████░░░  85%
+Technology Expert         ███████████████████░  95%
+AI Expert                 ███████████████████░  96%
+Prompt Engineering        ███████████████████░  95%
+Basic Video Editing       ████████████████░░░░  80%
+Basic Graphic Design      ████████████████░░░░  78%
+```
+
+### 🧰 Creative & Development Tools
+
+```text
+VS Code                   ███████████████████░  96%
+Android Studio            ██████████████████░░  90%
+Adobe Photoshop           █████████████████░░░  85%
+Photopea                  ███████████████████░  93%
+Git                       ██████████████████░░  88%
+CMD                       ███████████████████░  94%
+CapCut                    ██████████████████░░  89%
+WHM/cPanel                █████████████████░░░  85%
+CloudLinux                █████████████████░░░  85%
+LiteSpeed                 █████████████████░░░  85%
+Database Management       ██████████████████░░  90%
+Other Technical Tools     █████████████████░░░  85%
 ```
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:DC1695,100:22D3EE" width="100%" alt=""/>
