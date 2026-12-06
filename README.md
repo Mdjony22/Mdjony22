@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:DC1695,100:22D3EE&text=Md%20Jony&fontColor=ffffff&fontSize=68&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20Automation%20Specialist&descAlignY=60&descSize=21&animation=fadeIn" width="100%" alt="Md Jony"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:F56A0E,50:DC1695,100:14A0F1&text=Md%20Jony&fontColor=ffffff&fontSize=68&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20Automation%20Specialist&descAlignY=60&descSize=21&animation=fadeIn" width="100%" alt="Md Jony"/>
 
 <a href="https://mdjony.dev.bd"><img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=24&duration=3000&pause=900&color=DC1695&center=true&vCenter=true&width=720&lines=Hi+%F0%9F%91%8B%2C+I'm+Md+Jony;Full+Stack+Web+Developer+%7C+3%2B+Years;Laravel+%E2%80%A2+PHP+%E2%80%A2+Node.js+%E2%80%A2+Python;Building+premium%2C+high-performance+web+apps;AI+%26+Workflow+Automation+with+n8n" alt="Typing SVG"/></a>
 
@@ -23,7 +23,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:DC1695,100:22D3EE" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:F56A0E,50:DC1695,100:14A0F1" width="100%" alt=""/>
 
 ## 🚀 About Me
 
@@ -35,7 +35,7 @@ With a strong engineering background, I enjoy building **modular applications** 
 | :--- | :--- | :--- |
 | Advanced Laravel & Enterprise Web Apps | AI Automation & Cloud Infrastructure | Turning ideas into working products |
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:DC1695,100:22D3EE" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:F56A0E,50:DC1695,100:14A0F1" width="100%" alt=""/>
 
 ## 📊 Technical Skills
 
@@ -44,16 +44,16 @@ With a strong engineering background, I enjoy building **modular applications** 
 ### 🖥️ Backend & Logic
 
 <p>
-  <img src="https://img.shields.io/badge/Laravel-85%25-DC1695?style=flat-square&labelColor=0F172A&logo=laravel&logoColor=white" alt="Laravel 85%"/>
-  <img src="https://img.shields.io/badge/Node.js-70%25-DC1695?style=flat-square&labelColor=0F172A&logo=nodedotjs&logoColor=white" alt="Node.js 70%"/>
-  <img src="https://img.shields.io/badge/PHP-95%25-DC1695?style=flat-square&labelColor=0F172A&logo=php&logoColor=white" alt="PHP 95%"/>
-  <img src="https://img.shields.io/badge/Python-80%25-DC1695?style=flat-square&labelColor=0F172A&logo=python&logoColor=white" alt="Python 80%"/>
-  <img src="https://img.shields.io/badge/API_Development-90%25-DC1695?style=flat-square&labelColor=0F172A&logo=postman&logoColor=white" alt="API Development 90%"/>
-  <img src="https://img.shields.io/badge/MySQL-90%25-DC1695?style=flat-square&labelColor=0F172A&logo=mysql&logoColor=white" alt="MySQL 90%"/>
-  <img src="https://img.shields.io/badge/MongoDB-80%25-DC1695?style=flat-square&labelColor=0F172A&logo=mongodb&logoColor=white" alt="MongoDB 80%"/>
-  <img src="https://img.shields.io/badge/SQLite-85%25-DC1695?style=flat-square&labelColor=0F172A&logo=sqlite&logoColor=white" alt="SQLite 85%"/>
-  <img src="https://img.shields.io/badge/Firebase-80%25-DC1695?style=flat-square&labelColor=0F172A&logo=firebase&logoColor=white" alt="Firebase 80%"/>
-  <img src="https://img.shields.io/badge/JSON-90%25-DC1695?style=flat-square&labelColor=0F172A&logo=json&logoColor=white" alt="JSON 90%"/>
+  <img src="https://img.shields.io/badge/Laravel-85%25-F56A0E?style=flat-square&labelColor=0F172A&logo=laravel&logoColor=white" alt="Laravel 85%"/>
+  <img src="https://img.shields.io/badge/Node.js-70%25-F56A0E?style=flat-square&labelColor=0F172A&logo=nodedotjs&logoColor=white" alt="Node.js 70%"/>
+  <img src="https://img.shields.io/badge/PHP-95%25-F56A0E?style=flat-square&labelColor=0F172A&logo=php&logoColor=white" alt="PHP 95%"/>
+  <img src="https://img.shields.io/badge/Python-80%25-F56A0E?style=flat-square&labelColor=0F172A&logo=python&logoColor=white" alt="Python 80%"/>
+  <img src="https://img.shields.io/badge/API_Development-90%25-F56A0E?style=flat-square&labelColor=0F172A&logo=postman&logoColor=white" alt="API Development 90%"/>
+  <img src="https://img.shields.io/badge/MySQL-90%25-F56A0E?style=flat-square&labelColor=0F172A&logo=mysql&logoColor=white" alt="MySQL 90%"/>
+  <img src="https://img.shields.io/badge/MongoDB-80%25-F56A0E?style=flat-square&labelColor=0F172A&logo=mongodb&logoColor=white" alt="MongoDB 80%"/>
+  <img src="https://img.shields.io/badge/SQLite-85%25-F56A0E?style=flat-square&labelColor=0F172A&logo=sqlite&logoColor=white" alt="SQLite 85%"/>
+  <img src="https://img.shields.io/badge/Firebase-80%25-F56A0E?style=flat-square&labelColor=0F172A&logo=firebase&logoColor=white" alt="Firebase 80%"/>
+  <img src="https://img.shields.io/badge/JSON-90%25-F56A0E?style=flat-square&labelColor=0F172A&logo=json&logoColor=white" alt="JSON 90%"/>
 </p>
 
 ### 🎨 Frontend & UI
@@ -69,22 +69,22 @@ With a strong engineering background, I enjoy building **modular applications** 
 ### 🤖 AI Automation
 
 <p>
-  <img src="https://img.shields.io/badge/n8n-80%25-DC1695?style=flat-square&labelColor=0F172A&logo=n8n&logoColor=white" alt="n8n 80%"/>
-  <img src="https://img.shields.io/badge/Claude_AI-80%25-DC1695?style=flat-square&labelColor=0F172A&logo=claude&logoColor=white" alt="Claude AI 80%"/>
-  <img src="https://img.shields.io/badge/%F0%9F%A4%96_AI_Automation-85%25-DC1695?style=flat-square&labelColor=0F172A" alt="AI Automation 85%"/>
-  <img src="https://img.shields.io/badge/Bot_Development-80%25-DC1695?style=flat-square&labelColor=0F172A&logo=telegram&logoColor=white" alt="Bot Development 80%"/>
+  <img src="https://img.shields.io/badge/n8n-80%25-14A0F1?style=flat-square&labelColor=0F172A&logo=n8n&logoColor=white" alt="n8n 80%"/>
+  <img src="https://img.shields.io/badge/Claude_AI-80%25-14A0F1?style=flat-square&labelColor=0F172A&logo=claude&logoColor=white" alt="Claude AI 80%"/>
+  <img src="https://img.shields.io/badge/%F0%9F%A4%96_AI_Automation-85%25-14A0F1?style=flat-square&labelColor=0F172A" alt="AI Automation 85%"/>
+  <img src="https://img.shields.io/badge/Bot_Development-80%25-14A0F1?style=flat-square&labelColor=0F172A&logo=telegram&logoColor=white" alt="Bot Development 80%"/>
 </p>
 
 ### 📱 Software Development
 
 <p>
-  <img src="https://img.shields.io/badge/Android_Studio_(Learning)-50%25-DC1695?style=flat-square&labelColor=0F172A&logo=androidstudio&logoColor=white" alt="Android Studio (Learning) 50%"/>
-  <img src="https://img.shields.io/badge/Sketchware-60%25-DC1695?style=flat-square&labelColor=0F172A&logo=android&logoColor=white" alt="Sketchware 60%"/>
-  <img src="https://img.shields.io/badge/Kodular-50%25-DC1695?style=flat-square&labelColor=0F172A&logo=android&logoColor=white" alt="Kodular 50%"/>
-  <img src="https://img.shields.io/badge/Google_AI_Studio-85%25-DC1695?style=flat-square&labelColor=0F172A&logo=googlegemini&logoColor=white" alt="Google AI Studio 85%"/>
-  <img src="https://img.shields.io/badge/MT_Manager-95%25-DC1695?style=flat-square&labelColor=0F172A&logo=android&logoColor=white" alt="MT Manager 95%"/>
-  <img src="https://img.shields.io/badge/APK_Editor-86%25-DC1695?style=flat-square&labelColor=0F172A&logo=android&logoColor=white" alt="APK Editor 86%"/>
-  <img src="https://img.shields.io/badge/%F0%9F%94%A7_MP_Hub_%26_Others-60%25-DC1695?style=flat-square&labelColor=0F172A" alt="MP Hub & Others 60%"/>
+  <img src="https://img.shields.io/badge/Android_Studio_(Learning)-50%25-F56A0E?style=flat-square&labelColor=0F172A&logo=androidstudio&logoColor=white" alt="Android Studio (Learning) 50%"/>
+  <img src="https://img.shields.io/badge/Sketchware-60%25-F56A0E?style=flat-square&labelColor=0F172A&logo=android&logoColor=white" alt="Sketchware 60%"/>
+  <img src="https://img.shields.io/badge/Kodular-50%25-F56A0E?style=flat-square&labelColor=0F172A&logo=android&logoColor=white" alt="Kodular 50%"/>
+  <img src="https://img.shields.io/badge/Google_AI_Studio-85%25-F56A0E?style=flat-square&labelColor=0F172A&logo=googlegemini&logoColor=white" alt="Google AI Studio 85%"/>
+  <img src="https://img.shields.io/badge/MT_Manager-95%25-F56A0E?style=flat-square&labelColor=0F172A&logo=android&logoColor=white" alt="MT Manager 95%"/>
+  <img src="https://img.shields.io/badge/APK_Editor-86%25-F56A0E?style=flat-square&labelColor=0F172A&logo=android&logoColor=white" alt="APK Editor 86%"/>
+  <img src="https://img.shields.io/badge/%F0%9F%94%A7_MP_Hub_%26_Others-60%25-F56A0E?style=flat-square&labelColor=0F172A" alt="MP Hub & Others 60%"/>
 </p>
 
 ### 🌐 Digital Tools
@@ -103,21 +103,21 @@ With a strong engineering background, I enjoy building **modular applications** 
 ### 🧰 Creative & Development Tools
 
 <p>
-  <img src="https://img.shields.io/badge/%F0%9F%92%BB_VS_Code-96%25-DC1695?style=flat-square&labelColor=0F172A" alt="VS Code 96%"/>
-  <img src="https://img.shields.io/badge/Android_Studio-90%25-DC1695?style=flat-square&labelColor=0F172A&logo=androidstudio&logoColor=white" alt="Android Studio 90%"/>
-  <img src="https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F_Adobe_Photoshop-85%25-DC1695?style=flat-square&labelColor=0F172A" alt="Adobe Photoshop 85%"/>
-  <img src="https://img.shields.io/badge/Photopea-93%25-DC1695?style=flat-square&labelColor=0F172A&logo=photopea&logoColor=white" alt="Photopea 93%"/>
-  <img src="https://img.shields.io/badge/Git-88%25-DC1695?style=flat-square&labelColor=0F172A&logo=git&logoColor=white" alt="Git 88%"/>
-  <img src="https://img.shields.io/badge/%E2%8C%A8%EF%B8%8F_CMD-94%25-DC1695?style=flat-square&labelColor=0F172A" alt="CMD 94%"/>
-  <img src="https://img.shields.io/badge/%F0%9F%8E%AC_CapCut-89%25-DC1695?style=flat-square&labelColor=0F172A" alt="CapCut 89%"/>
-  <img src="https://img.shields.io/badge/WHM%2FcPanel-85%25-DC1695?style=flat-square&labelColor=0F172A&logo=cpanel&logoColor=white" alt="WHM/cPanel 85%"/>
-  <img src="https://img.shields.io/badge/CloudLinux-85%25-DC1695?style=flat-square&labelColor=0F172A&logo=linux&logoColor=white" alt="CloudLinux 85%"/>
-  <img src="https://img.shields.io/badge/%E2%9A%A1_LiteSpeed-85%25-DC1695?style=flat-square&labelColor=0F172A" alt="LiteSpeed 85%"/>
-  <img src="https://img.shields.io/badge/%F0%9F%97%84%EF%B8%8F_Database_Management-90%25-DC1695?style=flat-square&labelColor=0F172A" alt="Database Management 90%"/>
-  <img src="https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F_Other_Technical_Tools-85%25-DC1695?style=flat-square&labelColor=0F172A" alt="Other Technical Tools 85%"/>
+  <img src="https://img.shields.io/badge/%F0%9F%92%BB_VS_Code-96%25-14A0F1?style=flat-square&labelColor=0F172A" alt="VS Code 96%"/>
+  <img src="https://img.shields.io/badge/Android_Studio-90%25-14A0F1?style=flat-square&labelColor=0F172A&logo=androidstudio&logoColor=white" alt="Android Studio 90%"/>
+  <img src="https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F_Adobe_Photoshop-85%25-14A0F1?style=flat-square&labelColor=0F172A" alt="Adobe Photoshop 85%"/>
+  <img src="https://img.shields.io/badge/Photopea-93%25-14A0F1?style=flat-square&labelColor=0F172A&logo=photopea&logoColor=white" alt="Photopea 93%"/>
+  <img src="https://img.shields.io/badge/Git-88%25-14A0F1?style=flat-square&labelColor=0F172A&logo=git&logoColor=white" alt="Git 88%"/>
+  <img src="https://img.shields.io/badge/%E2%8C%A8%EF%B8%8F_CMD-94%25-14A0F1?style=flat-square&labelColor=0F172A" alt="CMD 94%"/>
+  <img src="https://img.shields.io/badge/%F0%9F%8E%AC_CapCut-89%25-14A0F1?style=flat-square&labelColor=0F172A" alt="CapCut 89%"/>
+  <img src="https://img.shields.io/badge/WHM%2FcPanel-85%25-14A0F1?style=flat-square&labelColor=0F172A&logo=cpanel&logoColor=white" alt="WHM/cPanel 85%"/>
+  <img src="https://img.shields.io/badge/CloudLinux-85%25-14A0F1?style=flat-square&labelColor=0F172A&logo=linux&logoColor=white" alt="CloudLinux 85%"/>
+  <img src="https://img.shields.io/badge/%E2%9A%A1_LiteSpeed-85%25-14A0F1?style=flat-square&labelColor=0F172A" alt="LiteSpeed 85%"/>
+  <img src="https://img.shields.io/badge/%F0%9F%97%84%EF%B8%8F_Database_Management-90%25-14A0F1?style=flat-square&labelColor=0F172A" alt="Database Management 90%"/>
+  <img src="https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F_Other_Technical_Tools-85%25-14A0F1?style=flat-square&labelColor=0F172A" alt="Other Technical Tools 85%"/>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:DC1695,100:22D3EE" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:F56A0E,50:DC1695,100:14A0F1" width="100%" alt=""/>
 
 ## 🛠️ Tech Stack
 
@@ -137,7 +137,7 @@ With a strong engineering background, I enjoy building **modular applications** 
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:DC1695,100:22D3EE" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:F56A0E,50:DC1695,100:14A0F1" width="100%" alt=""/>
 
 ## 💼 What I Offer
 
@@ -172,7 +172,7 @@ Automating repetitive business processes with AI integrations and workflow tools
 
 </details>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:DC1695,100:22D3EE" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:F56A0E,50:DC1695,100:14A0F1" width="100%" alt=""/>
 
 ## 🏆 Featured Projects
 
@@ -227,19 +227,19 @@ Multi-vendor e-commerce dashboard with advanced reporting, automated invoicing a
 </tr>
 </table>
 
-<div align="center"><a href="https://mdjony.dev.bd"><img src="https://img.shields.io/badge/See_All_Projects-mdjony.dev.bd-22D3EE?style=for-the-badge" alt="All projects"/></a></div>
+<div align="center"><a href="https://mdjony.dev.bd"><img src="https://img.shields.io/badge/See_All_Projects-mdjony.dev.bd-14A0F1?style=for-the-badge" alt="All projects"/></a></div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:DC1695,100:22D3EE" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:F56A0E,50:DC1695,100:14A0F1" width="100%" alt=""/>
 
 ## 📈 GitHub Stats
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Mdjony22&background=0F172A&ring=DC1695&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=DC1695&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8&stroke=334155&border=334155" alt="GitHub streak"/>
+<img src="https://streak-stats.demolab.com?user=Mdjony22&background=0F172A&ring=DC1695&fire=F56A0E&currStreakLabel=14A0F1&sideLabels=DC1695&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8&stroke=334155&border=334155" alt="GitHub streak"/>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:DC1695,100:22D3EE" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:F56A0E,50:DC1695,100:14A0F1" width="100%" alt=""/>
 
 ## 🌐 Connect With Me
 
@@ -258,6 +258,6 @@ Multi-vendor e-commerce dashboard with advanced reporting, automated invoicing a
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:22D3EE,100:DC1695&section=footer" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:14A0F1,50:DC1695,100:F56A0E&section=footer" width="100%" alt=""/>
 
 </div>
