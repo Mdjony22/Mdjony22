@@ -1,155 +1,193 @@
-<!-- ===================== HEADER ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0F2027,50:203A43,100:2C5364&text=Md%20Jony&fontColor=ffffff&fontSize=64&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20Automation%20Specialist&descAlignY=58&descSize=20&animation=fadeIn" width="100%" alt="Md Jony banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:DC1695,100:22D3EE&text=Md%20Jony&fontColor=ffffff&fontSize=68&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20Automation%20Specialist&descAlignY=60&descSize=21&animation=fadeIn" width="100%" alt="Md Jony"/>
 
-<a href="https://github.com/Mdjony22"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I'm+Md+Jony;Full+Stack+Web+Developer+%7C+3%2B+Years+Experience;Founder+of+MJ+Mod+Lab;I+build+scalable+web+apps+%26+AI+automation" alt="Typing SVG"/></a>
+<a href="https://mdjony.dev.bd"><img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=600&size=24&duration=3000&pause=900&color=DC1695&center=true&vCenter=true&width=720&lines=Hi+%F0%9F%91%8B%2C+I'm+Md+Jony;Full+Stack+Web+Developer+%7C+3%2B+Years;Laravel+%E2%80%A2+PHP+%E2%80%A2+Node.js+%E2%80%A2+Python;Building+premium%2C+high-performance+web+apps;AI+%26+Workflow+Automation+with+n8n" alt="Typing SVG"/></a>
 
 <br/>
 
-<img src="https://img.shields.io/badge/📍_Kishoreganj,_Dhaka,_Bangladesh-0F172A?style=for-the-badge" alt="Location"/>
-<img src="https://img.shields.io/badge/💼_Open_to_Work-22C55E?style=for-the-badge" alt="Open to work"/>
-<img src="https://komarev.com/ghpvc/?username=Mdjony22&label=Profile+Views&color=0ea5e9&style=for-the-badge" alt="Profile views"/>
+<img src="https://img.shields.io/badge/🚀_Available_for_Freelance_%26_Full--time_Roles-DC1695?style=for-the-badge" alt="Available"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/📍_Kishoreganj,_Dhaka,_Bangladesh-0F172A?style=flat-square" alt="Location"/>
+<img src="https://img.shields.io/badge/🏢_Founder-MJ_Mod_Lab-0F172A?style=flat-square" alt="MJ Mod Lab"/>
+<img src="https://komarev.com/ghpvc/?username=Mdjony22&label=Profile+Views&color=DC1695&style=flat-square" alt="Views"/>
 
 <br/><br/>
 
-<a href="http://mdjony.dev.bd"><img src="https://img.shields.io/badge/Portfolio-mdjony.dev.bd-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
-<a href="https://linkedin.com/in/mdjony765"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://t.me/mdjony1214"><img src="https://img.shields.io/badge/Telegram-Chat-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
-<a href="mailto:mdjony1214@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://mdjony.dev.bd"><img src="https://img.shields.io/badge/🌐_Portfolio-mdjony.dev.bd-DC1695?style=for-the-badge" alt="Portfolio"/></a>
+<a href="https://wa.me/8801908798765"><img src="https://img.shields.io/badge/WhatsApp-Hire_Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
+<a href="https://www.linkedin.com/in/mdjony765/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://t.me/mdjony765"><img src="https://img.shields.io/badge/Telegram-Chat-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
 
 </div>
 
-<br/>
-
----
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:DC1695,100:22D3EE" width="100%" alt=""/>
 
 ## 🚀 About Me
 
-I am a passionate **Full Stack Web Developer** from **Kishoreganj, Dhaka, Bangladesh**, with **3+ years of professional experience** building modern web applications, automation systems, APIs, and business solutions.
+I am a **full stack web developer** based in **Kishoreganj, Dhaka, Bangladesh**, with **3+ years of professional experience** crafting premium, high-performance web applications using **Laravel, PHP, Node.js, Python** and modern frontend technologies.
 
-I specialize in developing **scalable applications** using **Laravel, PHP, Node.js, Python, MySQL, Firebase**, and modern frontend technologies. I enjoy solving complex problems and creating innovative digital solutions that help businesses grow.
+With a strong engineering background, I enjoy building **modular applications** that combine robust logic with smooth interfaces, from e-commerce platforms and SaaS products to **API ecosystems** and **AI-powered workflow automation**.
 
-| 🔭 Current Focus | 🌱 Learning | ⚡ Superpower |
+| 🎯 Focus | 🌱 Learning | ⚡ I Love |
 | :--- | :--- | :--- |
 | Advanced Laravel & Enterprise Web Apps | AI Automation & Cloud Infrastructure | Turning ideas into working products |
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:DC1695,100:22D3EE" width="100%" alt=""/>
+
+## 📊 Core Expertise
+
+```text
+PHP              ████████████████████░  95%
+API Development  ██████████████████░░░  90%
+Laravel          █████████████████░░░░  85%
+Python           ████████████████░░░░░  80%
+Node.js          ██████████████░░░░░░░  70%
+```
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:DC1695,100:22D3EE" width="100%" alt=""/>
 
 ## 🛠️ Tech Stack
 
-### 🔧 Languages
-<p>
-  <img src="https://skillicons.dev/icons?i=php,js,py,html,css,mysql&theme=dark" alt="Languages"/>
-</p>
+<div align="center">
 
-### ⚙️ Frameworks & Libraries
-<p>
-  <img src="https://skillicons.dev/icons?i=laravel,nodejs,bootstrap,tailwind,wordpress&theme=dark" alt="Frameworks"/>
-</p>
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=php,js,py,html,css,mysql&theme=light" alt="Languages"/>
 
-### 🗄️ Databases & Cloud
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,firebase&theme=dark" alt="Databases"/>
-</p>
+**Frameworks & Libraries**<br/>
+<img src="https://skillicons.dev/icons?i=laravel,nodejs,bootstrap,tailwind,wordpress&theme=light" alt="Frameworks"/>
 
-### 🧰 Tools & Platforms
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,ps&theme=dark" alt="Tools"/>
-  <img src="https://img.shields.io/badge/WHM%2FcPanel-FF6C2C?style=for-the-badge&logo=cpanel&logoColor=white" alt="cPanel"/>
-  <img src="https://img.shields.io/badge/LiteSpeed-0B5FFF?style=for-the-badge" alt="LiteSpeed"/>
-  <img src="https://img.shields.io/badge/CloudLinux-1E88E5?style=for-the-badge" alt="CloudLinux"/>
-</p>
+**Databases & Cloud**<br/>
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,sqlite,firebase,postgres&theme=light" alt="Databases"/>
 
----
+**Tools & Platforms**<br/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,ps&theme=light" alt="Tools"/>
 
-## 💼 Professional Skills
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:DC1695,100:22D3EE" width="100%" alt=""/>
+
+## 💼 What I Offer
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 🖥️ Backend Development
-`Laravel` `PHP` `Node.js` `Python` `REST API` `MySQL` `MongoDB` `SQLite` `Firebase`
-
-### 🎨 Frontend Development
-`HTML5` `CSS3` `JavaScript` `Bootstrap` `Tailwind CSS` `UI/UX Design` `WordPress` `Blogger`
-
-### 🤖 AI & Automation
-`AI Automation` `n8n Workflows` `Claude AI` `Google AI Studio` `Telegram Bots` `Business Process Automation`
+### 🖥️ Web Application Development
+High-performance, responsive web apps tailored to your exact business needs using **Laravel** and modern stacks.
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 📱 Mobile Development
-`Android Studio` `Sketchware` `Kodular` `APK Modification` `MT Manager` `APK Editor`
+### 🔌 API Development & Integration
+Secure, RESTful and scalable APIs for platforms, mobile applications and third-party systems.
 
-### 🌐 Digital & Technical Expertise
-`SEO Optimization` `Digital Marketing` `Cyber Security` `Prompt Engineering` `Cloud Solutions` `Database Management` `WHM/cPanel` `CloudLinux` `LiteSpeed Server`
+</td>
+<td width="33%" valign="top">
+
+### 🤖 AI & Workflow Automation
+Automating repetitive business processes with AI integrations and workflow tools like **n8n**, plus Telegram and WhatsApp bots.
 
 </td>
 </tr>
 </table>
 
----
+<details>
+<summary><b>More skills & services</b></summary>
+<br/>
 
-## 🔥 Featured Services
+`Firebase Solutions` `Cloud Applications` `SEO Optimization` `Digital Marketing` `Cyber Security` `Prompt Engineering` `Business Management Systems` `Android Studio` `Sketchware` `Kodular` `WHM/cPanel` `CloudLinux` `LiteSpeed` `Claude AI` `Google AI Studio` `n8n`
+
+</details>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:DC1695,100:22D3EE" width="100%" alt=""/>
+
+## 🏆 Featured Projects
 
 <table>
-<tr><td>✅ Custom Website Development</td><td>✅ Web Application Development</td></tr>
-<tr><td>✅ Business Automation Solutions</td><td>✅ API Development & Integration</td></tr>
-<tr><td>✅ AI Automation Systems</td><td>✅ Telegram Bot Development</td></tr>
-<tr><td>✅ Cloud-Based Applications</td><td>✅ Firebase Solutions</td></tr>
-<tr><td>✅ SEO Optimization</td><td>✅ Business Management Systems</td></tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛍️ Multishop & MicroJobs Platform
+Online shopping experience plus a marketplace for small online tasks, with dashboards for buyers, sellers and freelancers.<br/>
+<sub>Laravel · Tailwind CSS · MySQL · JavaScript</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### 🚀 SMM Panel
+Social media marketing services platform with service management and a clean, responsive interface.<br/>
+<sub>Laravel · Tailwind CSS · MySQL · JavaScript</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 💬 [Website to WhatsApp Order Automation](https://mdjony.dev.bd/projects/website-to-whatsapp-order-automation)
+Automates customer orders from websites straight to WhatsApp, in real time with advanced control.<br/>
+<sub>Next.js · TypeScript · Node.js · Express · SQLite · WhatsApp API</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### 📱 [WhatsApp Automation (SaaS)](https://mdjony.dev.bd/projects/whatsapp-automation-saas)
+SaaS platform to automate WhatsApp business operations, customers and orders.<br/>
+<sub>Nest.js · TypeScript · Node.js · Express · PostgreSQL</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🎓 Learning Management System
+Create, manage and sell online courses with powerful admin tools and student management.<br/>
+<sub>Laravel · PHP · MySQL · Tailwind CSS</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### 🛒 E-Commerce Management Platform
+Multi-vendor e-commerce dashboard with advanced reporting, automated invoicing and customizable themes.<br/>
+<sub>Laravel · MySQL · Tailwind CSS</sub>
+
+</td>
+</tr>
 </table>
 
----
+<div align="center"><a href="https://mdjony.dev.bd"><img src="https://img.shields.io/badge/See_All_Projects-mdjony.dev.bd-22D3EE?style=for-the-badge" alt="All projects"/></a></div>
 
-## 📈 GitHub Statistics
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:DC1695,100:22D3EE" width="100%" alt=""/>
+
+## 📈 GitHub Stats
 
 <div align="center">
 
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Mdjony22&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+<img src="https://streak-stats.demolab.com?user=Mdjony22&background=0F172A&ring=DC1695&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=DC1695&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=94A3B8&stroke=334155&border=334155" alt="GitHub streak"/>
 
 </div>
 
----
-
-## 🎯 Current Focus
-
-- 🔨 Advanced **Laravel** development
-- 🤖 **AI automation** solutions
-- 🏢 Enterprise web applications
-- ⚙️ Business automation platforms
-- ☁️ Cloud infrastructure
-- 🔌 API ecosystem development
-
----
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:DC1695,100:22D3EE" width="100%" alt=""/>
 
 ## 🌐 Connect With Me
 
 <div align="center">
 
-<a href="https://facebook.com/mdjony1214"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
+<a href="https://wa.me/8801908798765"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
+<a href="https://www.linkedin.com/in/mdjony765/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://facebook.com/mdjony124"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
 <a href="https://instagram.com/mdjony1214"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
-<a href="https://x.com/mdjony1214"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
-<a href="https://t.me/mdjony1214"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
-<a href="https://linkedin.com/in/mdjony765"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="mailto:mdjony1214@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://x.com/mdjony765"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
+<a href="https://t.me/mdjony765"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram"/></a>
 
-</div>
-
----
-
-<div align="center">
+<br/><br/>
 
 ### 💡 *"Building digital solutions that transform ideas into reality."*
 
-⭐ If you like my work, consider following my profile and exploring my repositories.
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:2C5364,50:203A43,100:0F2027&section=footer" width="100%" alt="footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:22D3EE,100:DC1695&section=footer" width="100%" alt=""/>
 
 </div>
