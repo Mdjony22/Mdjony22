@@ -43,79 +43,79 @@ With a strong engineering background, I enjoy building **modular applications** 
 
 ### 🖥️ Backend & Logic
 
-```text
-Laravel                   █████████████████░░░  85%
-Node.js                   ██████████████░░░░░░  70%
-PHP                       ███████████████████░  95%
-Python                    ████████████████░░░░  80%
-API Development           ██████████████████░░  90%
-MySQL                     ██████████████████░░  90%
-MongoDB                   ████████████████░░░░  80%
-SQLite                    █████████████████░░░  85%
-Firebase                  ████████████████░░░░  80%
-JSON                      ██████████████████░░  90%
-```
+<p>
+  <img src="https://img.shields.io/badge/Laravel-85%25-DC1695?style=flat-square&labelColor=0F172A&logo=laravel&logoColor=white" alt="Laravel 85%"/>
+  <img src="https://img.shields.io/badge/Node.js-70%25-DC1695?style=flat-square&labelColor=0F172A&logo=nodedotjs&logoColor=white" alt="Node.js 70%"/>
+  <img src="https://img.shields.io/badge/PHP-95%25-DC1695?style=flat-square&labelColor=0F172A&logo=php&logoColor=white" alt="PHP 95%"/>
+  <img src="https://img.shields.io/badge/Python-80%25-DC1695?style=flat-square&labelColor=0F172A&logo=python&logoColor=white" alt="Python 80%"/>
+  <img src="https://img.shields.io/badge/API_Development-90%25-DC1695?style=flat-square&labelColor=0F172A&logo=postman&logoColor=white" alt="API Development 90%"/>
+  <img src="https://img.shields.io/badge/MySQL-90%25-DC1695?style=flat-square&labelColor=0F172A&logo=mysql&logoColor=white" alt="MySQL 90%"/>
+  <img src="https://img.shields.io/badge/MongoDB-80%25-DC1695?style=flat-square&labelColor=0F172A&logo=mongodb&logoColor=white" alt="MongoDB 80%"/>
+  <img src="https://img.shields.io/badge/SQLite-85%25-DC1695?style=flat-square&labelColor=0F172A&logo=sqlite&logoColor=white" alt="SQLite 85%"/>
+  <img src="https://img.shields.io/badge/Firebase-80%25-DC1695?style=flat-square&labelColor=0F172A&logo=firebase&logoColor=white" alt="Firebase 80%"/>
+  <img src="https://img.shields.io/badge/JSON-90%25-DC1695?style=flat-square&labelColor=0F172A&logo=json&logoColor=white" alt="JSON 90%"/>
+</p>
 
 ### 🎨 Frontend & UI
 
-```text
-HTML5 / CSS3              ███████████████████░  95%
-JavaScript                ████████████████░░░░  80%
-UI/UX Design              █████████████████░░░  85%
-WordPress                 ████████████████░░░░  80%
-Blogger                   ███████████████░░░░░  75%
-```
+<p>
+  <img src="https://img.shields.io/badge/HTML5_%2F_CSS3-95%25-DC1695?style=flat-square&labelColor=0F172A&logo=html5&logoColor=white" alt="HTML5 / CSS3 95%"/>
+  <img src="https://img.shields.io/badge/JavaScript-80%25-DC1695?style=flat-square&labelColor=0F172A&logo=javascript&logoColor=white" alt="JavaScript 80%"/>
+  <img src="https://img.shields.io/badge/UI%2FUX_Design-85%25-DC1695?style=flat-square&labelColor=0F172A&logo=figma&logoColor=white" alt="UI/UX Design 85%"/>
+  <img src="https://img.shields.io/badge/WordPress-80%25-DC1695?style=flat-square&labelColor=0F172A&logo=wordpress&logoColor=white" alt="WordPress 80%"/>
+  <img src="https://img.shields.io/badge/Blogger-75%25-DC1695?style=flat-square&labelColor=0F172A&logo=blogger&logoColor=white" alt="Blogger 75%"/>
+</p>
 
 ### 🤖 AI Automation
 
-```text
-n8n                       ████████████████░░░░  80%
-Claude AI                 ████████████████░░░░  80%
-AI Automation             █████████████████░░░  85%
-Bot Development           ████████████████░░░░  80%
-```
+<p>
+  <img src="https://img.shields.io/badge/n8n-80%25-DC1695?style=flat-square&labelColor=0F172A&logo=n8n&logoColor=white" alt="n8n 80%"/>
+  <img src="https://img.shields.io/badge/Claude_AI-80%25-DC1695?style=flat-square&labelColor=0F172A&logo=claude&logoColor=white" alt="Claude AI 80%"/>
+  <img src="https://img.shields.io/badge/%F0%9F%A4%96_AI_Automation-85%25-DC1695?style=flat-square&labelColor=0F172A" alt="AI Automation 85%"/>
+  <img src="https://img.shields.io/badge/Bot_Development-80%25-DC1695?style=flat-square&labelColor=0F172A&logo=telegram&logoColor=white" alt="Bot Development 80%"/>
+</p>
 
 ### 📱 Software Development
 
-```text
-Android Studio (Learning) ██████████░░░░░░░░░░  50%
-Sketchware                ████████████░░░░░░░░  60%
-Kodular                   ██████████░░░░░░░░░░  50%
-Google AI Studio          █████████████████░░░  85%
-MT Manager                ███████████████████░  95%
-APK Editor                █████████████████░░░  86%
-MP Hub & Others           ████████████░░░░░░░░  60%
-```
+<p>
+  <img src="https://img.shields.io/badge/Android_Studio_(Learning)-50%25-DC1695?style=flat-square&labelColor=0F172A&logo=androidstudio&logoColor=white" alt="Android Studio (Learning) 50%"/>
+  <img src="https://img.shields.io/badge/Sketchware-60%25-DC1695?style=flat-square&labelColor=0F172A&logo=android&logoColor=white" alt="Sketchware 60%"/>
+  <img src="https://img.shields.io/badge/Kodular-50%25-DC1695?style=flat-square&labelColor=0F172A&logo=android&logoColor=white" alt="Kodular 50%"/>
+  <img src="https://img.shields.io/badge/Google_AI_Studio-85%25-DC1695?style=flat-square&labelColor=0F172A&logo=googlegemini&logoColor=white" alt="Google AI Studio 85%"/>
+  <img src="https://img.shields.io/badge/MT_Manager-95%25-DC1695?style=flat-square&labelColor=0F172A&logo=android&logoColor=white" alt="MT Manager 95%"/>
+  <img src="https://img.shields.io/badge/APK_Editor-86%25-DC1695?style=flat-square&labelColor=0F172A&logo=android&logoColor=white" alt="APK Editor 86%"/>
+  <img src="https://img.shields.io/badge/%F0%9F%94%A7_MP_Hub_%26_Others-60%25-DC1695?style=flat-square&labelColor=0F172A" alt="MP Hub & Others 60%"/>
+</p>
 
 ### 🌐 Digital Tools
 
-```text
-Cyber Security            ██████████████████░░  88%
-Digital Marketing         ██████████████████░░  90%
-SEO Expert                █████████████████░░░  85%
-Technology Expert         ███████████████████░  95%
-AI Expert                 ███████████████████░  96%
-Prompt Engineering        ███████████████████░  95%
-Basic Video Editing       ████████████████░░░░  80%
-Basic Graphic Design      ████████████████░░░░  78%
-```
+<p>
+  <img src="https://img.shields.io/badge/Cyber_Security-88%25-DC1695?style=flat-square&labelColor=0F172A&logo=kalilinux&logoColor=white" alt="Cyber Security 88%"/>
+  <img src="https://img.shields.io/badge/Digital_Marketing-90%25-DC1695?style=flat-square&labelColor=0F172A&logo=googleads&logoColor=white" alt="Digital Marketing 90%"/>
+  <img src="https://img.shields.io/badge/SEO_Expert-85%25-DC1695?style=flat-square&labelColor=0F172A&logo=googlesearchconsole&logoColor=white" alt="SEO Expert 85%"/>
+  <img src="https://img.shields.io/badge/%F0%9F%92%A1_Technology_Expert-95%25-DC1695?style=flat-square&labelColor=0F172A" alt="Technology Expert 95%"/>
+  <img src="https://img.shields.io/badge/%F0%9F%A7%A0_AI_Expert-96%25-DC1695?style=flat-square&labelColor=0F172A" alt="AI Expert 96%"/>
+  <img src="https://img.shields.io/badge/%E2%9C%8D%EF%B8%8F_Prompt_Engineering-95%25-DC1695?style=flat-square&labelColor=0F172A" alt="Prompt Engineering 95%"/>
+  <img src="https://img.shields.io/badge/%F0%9F%8E%AC_Basic_Video_Editing-80%25-DC1695?style=flat-square&labelColor=0F172A" alt="Basic Video Editing 80%"/>
+  <img src="https://img.shields.io/badge/%F0%9F%8E%A8_Basic_Graphic_Design-78%25-DC1695?style=flat-square&labelColor=0F172A" alt="Basic Graphic Design 78%"/>
+</p>
 
 ### 🧰 Creative & Development Tools
 
-```text
-VS Code                   ███████████████████░  96%
-Android Studio            ██████████████████░░  90%
-Adobe Photoshop           █████████████████░░░  85%
-Photopea                  ███████████████████░  93%
-Git                       ██████████████████░░  88%
-CMD                       ███████████████████░  94%
-CapCut                    ██████████████████░░  89%
-WHM/cPanel                █████████████████░░░  85%
-CloudLinux                █████████████████░░░  85%
-LiteSpeed                 █████████████████░░░  85%
-Database Management       ██████████████████░░  90%
-Other Technical Tools     █████████████████░░░  85%
-```
+<p>
+  <img src="https://img.shields.io/badge/%F0%9F%92%BB_VS_Code-96%25-DC1695?style=flat-square&labelColor=0F172A" alt="VS Code 96%"/>
+  <img src="https://img.shields.io/badge/Android_Studio-90%25-DC1695?style=flat-square&labelColor=0F172A&logo=androidstudio&logoColor=white" alt="Android Studio 90%"/>
+  <img src="https://img.shields.io/badge/%F0%9F%96%BC%EF%B8%8F_Adobe_Photoshop-85%25-DC1695?style=flat-square&labelColor=0F172A" alt="Adobe Photoshop 85%"/>
+  <img src="https://img.shields.io/badge/Photopea-93%25-DC1695?style=flat-square&labelColor=0F172A&logo=photopea&logoColor=white" alt="Photopea 93%"/>
+  <img src="https://img.shields.io/badge/Git-88%25-DC1695?style=flat-square&labelColor=0F172A&logo=git&logoColor=white" alt="Git 88%"/>
+  <img src="https://img.shields.io/badge/%E2%8C%A8%EF%B8%8F_CMD-94%25-DC1695?style=flat-square&labelColor=0F172A" alt="CMD 94%"/>
+  <img src="https://img.shields.io/badge/%F0%9F%8E%AC_CapCut-89%25-DC1695?style=flat-square&labelColor=0F172A" alt="CapCut 89%"/>
+  <img src="https://img.shields.io/badge/WHM%2FcPanel-85%25-DC1695?style=flat-square&labelColor=0F172A&logo=cpanel&logoColor=white" alt="WHM/cPanel 85%"/>
+  <img src="https://img.shields.io/badge/CloudLinux-85%25-DC1695?style=flat-square&labelColor=0F172A&logo=linux&logoColor=white" alt="CloudLinux 85%"/>
+  <img src="https://img.shields.io/badge/%E2%9A%A1_LiteSpeed-85%25-DC1695?style=flat-square&labelColor=0F172A" alt="LiteSpeed 85%"/>
+  <img src="https://img.shields.io/badge/%F0%9F%97%84%EF%B8%8F_Database_Management-90%25-DC1695?style=flat-square&labelColor=0F172A" alt="Database Management 90%"/>
+  <img src="https://img.shields.io/badge/%F0%9F%9B%A0%EF%B8%8F_Other_Technical_Tools-85%25-DC1695?style=flat-square&labelColor=0F172A" alt="Other Technical Tools 85%"/>
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:DC1695,100:22D3EE" width="100%" alt=""/>
 
